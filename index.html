@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Portafolio</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #0f172a, #020617);
+      color: #e2e8f0;
+    }
+
+    header {
+      background: rgba(2, 6, 23, 0.9);
+      backdrop-filter: blur(10px);
+      padding: 30px 20px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #94a3b8;
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav a {
+      color: #38bdf8;
+      margin: 0 15px;
+      text-decoration: none;
+      position: relative;
+      padding-bottom: 5px;
+      font-size: 15px;
+      letter-spacing: 1px;
+    }
+
+    nav a::after,
+    section h2::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0%;
+      height: 2px;
+      background: linear-gradient(to right, #38bdf8, transparent);
+      transition: width 0.3s;
+    }
+
+    nav a:hover::after,
+    section h2:hover::after {
+      width: 100%;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section h2 {
+      position: relative;
+      display: inline-block;
+      margin-bottom: 25px;
+      font-size: 26px;
+    }
+
+    .card {
+      background: rgba(30, 41, 59, 0.8);
+      padding: 25px;
+      margin: 20px 0;
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    a {
+      color: #38bdf8;
+    }
+
+    button {
+      background: linear-gradient(45deg, #38bdf8, #0ea5e9);
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      cursor: pointer;
+      color: white;
+      font-weight: bold;
+      letter-spacing: 1px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 20px rgba(56,189,248,0.4);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      margin-top: 40px;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2em;
+      }
+
+      section {
+        padding: 30px 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Leonel Mojarro</h1>
+  <p>Desarrollador Web | Creador de Páginas | Diseñador de Invitaciones</p>
+
+  <nav>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section id="sobre-mi">
+  <h2>Sobre mí</h2>
+  <div class="card">
+    <p>
+      Soy desarrollador web enfocado en crear páginas modernas, rápidas y atractivas. 
+      También diseño invitaciones digitales para eventos como cumpleaños y más.
+    </p>
+  </div>
+</section>
+
+<section id="servicios">
+  <h2>Servicios</h2>
+  <div class="card">
+    <ul>
+      <li>Creación de páginas web para negocios</li>
+      <li>Landing pages</li>
+      <li>Invitaciones digitales</li>
+      <li>Optimización y diseño web</li>
+    </ul>
+  </div>
+</section>
+
+<section id="links">
+  <h2>Ejemplos de mi Trabajo (links)</h2>
+  <div class="card">
+    <ul>
+      <li><a href="https://tchevito.github.io/60x/" target="_blank">Proyecto 1 - juego</a></li>
+      <li><a href="https://tchevito.github.io/ejemploXV/" target="_blank">Proyecto 2 - Invitación digital</a></li>
+      <li><a href="https://tchevito.github.io/ejemploBirria/" target="_blank">Proyecto 3 - Puesto de Tacos</a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <div class="card">
+    <p>¿Quieres una página web? Contáctame:</p>
+    <button onclick="alert('Envíame mensaje por Facebook')">Contactar</button>
+  </div>
+</section>
+
+<footer>
+</footer>
+
+</body>
+</html>
